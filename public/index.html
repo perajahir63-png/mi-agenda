@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agenda Profesional</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <div class="app-container">
+    <!-- ENCABEZADO -->
+    <header class="app-header">
+      <h1>⚔️ Pablo web ⚔️</h1>
+      <div class="user-panel">
+        <span id="user-email" class="hidden"></span>
+        <button id="logout">Cerrar sesión</button>
+      </div>
+    </header>
+
+    <!-- LOGIN -->
+    <section id="login-section" class="card">
+      <h2>Iniciar sesión</h2>
+      <input type="email" id="email" placeholder="Correo electrónico" />
+      <input type="password" id="password" placeholder="Contraseña" />
+      <p id="login-error" class="error-message"></p>
+      <button id="login-btn">Ingresar</button>
+    </section>
+
+    <!-- AGENDA -->
+    <section id="agenda-section" class="hidden">
+      <div class="input-task">
+        <input type="text" id="new-task" placeholder="Escribe una tarea..." />
+        <button id="add-task">+ Agregar</button>
+      </div>
+
+      <div class="filters">
+        <button class="filter active" data-filter="all">Todas</button>
+        <button class="filter" data-filter="pending">Pendientes</button>
+        <button class="filter" data-filter="completed">Completadas</button>
+      </div>
+
+      <div id="task-list"></div>
+    </section>
+  </div>
+</body>
+</html>
+
+ <footer class="footer">
+  Creador:  E.Jahir.Q
+</footer>
+
+<!-- Chat Global -->
+<section id="chat-section" class="hidden">
+  <div class="chat-box">
+    <div id="chat-messages" class="chat-messages"></div>
+    <div class="chat-input">
+      <input type="text" id="chat-message" placeholder="Escribe un mensaje..." />
+      <button id="send-message">Enviar</button>
+    </div>
+  </div>
+</section>
+
